@@ -1,0 +1,2 @@
+- [Cuckoo Sandbox](https://cuckoosandbox.org/) - Cuckoo Sandbox is the leading open source automated malware analysis system.
+- [Javascript Vulnerability dataset](http://www.inf.u-szeged.hu/~ferenc/papers/JSVulnerabilityDataSet/) - Dataset constructed from the vulnerability information in public databases of the Node Security Project and the Snyk platform, and code fixing patches from GitHub.
