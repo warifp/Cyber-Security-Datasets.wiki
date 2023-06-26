@@ -4,6 +4,6 @@ This repository contains a list of the awesome cybersecurity datasets we found o
 
 ## Table of Contents
 
-- [Network Traffic](#network-traffic)
-- [Malware](#malware)
-- [Software](#software)
+- [Network Traffic](/network-traffic)
+- [Malware](/malware)
+- [Software](/software)
