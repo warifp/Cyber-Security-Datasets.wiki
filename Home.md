@@ -16,3 +16,5 @@ This repository contains a list of the awesome cybersecurity datasets we found o
 - [Binaries](Binaries)
 - [Phishing](Phishing)
 - [Passwords Frequency](Passwords-Frequency)
+- [Ransomeware](Ransomeware)
+- [Cloud](cloud)
