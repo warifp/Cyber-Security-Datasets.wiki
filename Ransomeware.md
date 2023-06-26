@@ -1,0 +1,1 @@
+- [ISOT - Ransomware Detection Dataset](https://onlineacademiccommunity.uvic.ca/isot/2022/11/27/botnet-and-ransomware-detection-datasets/) - The ISOT Ransomware Detection dataset consists of over 420 GB of ransomware and benign programmes execution traces.
