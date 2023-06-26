@@ -1,0 +1,1 @@
+[ISOT - Cloud Security Datasets](https://onlineacademiccommunity.uvic.ca/isot/2022/11/25/cloud-security-datasets/) - The ISOT Cloud IDS (ISOT CID) dataset consists of over 8Tb data collected in a real cloud environment and includes network traffic at VM and hypervisor levels, system logs, performance data (e.g. CPU utilization), and system calls.
