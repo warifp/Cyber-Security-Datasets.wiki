@@ -4,6 +4,15 @@ This repository contains a list of the awesome cybersecurity datasets we found o
 
 ## Table of Contents
 
-- [Network Traffic](network-traffic)
-- [Malware](malware)
-- [Software](software)
+- [Network Traffic](Network-Traffic)
+- [Malware](Malware)
+- [Software](Software)
+- [Web Apps](Web-Apps)
+- [URLs & Domain Names](URLs-&-Domain-Names)
+- [Host](Host)
+- [Email](Email)
+- [Fraud](Fraud]
+- [Honeypots](Honeypots)
+- [Binaries](Binaries)
+- [Phishing](Phishing)
+- [Passwords Frequency](Passwords Frequency)
